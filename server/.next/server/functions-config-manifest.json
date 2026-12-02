@@ -4,13 +4,13 @@
     "/[categorie]/[produs]/fisa-tehnica": {},
     "/api/admin/categories/[slug]": {},
     "/api/admin/categories": {},
+    "/api/admin/export": {},
     "/api/admin/products/[id]": {},
     "/api/admin/products/bulk": {},
-    "/api/admin/export": {},
     "/api/admin/products": {},
     "/api/admin/submissions/[id]": {},
     "/api/admin/uploads": {},
-    "/media/[file]": {},
-    "/api/submissions": {}
+    "/api/submissions": {},
+    "/media/[file]": {}
   }
 }

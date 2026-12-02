@@ -161,6 +161,12 @@
       "namedRegex": "^/apple\\-icon\\.png(?:/)?$"
     },
     {
+      "page": "/comercial-industrial",
+      "regex": "^/comercial\\-industrial(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/comercial\\-industrial(?:/)?$"
+    },
+    {
       "page": "/contact",
       "regex": "^/contact(?:/)?$",
       "routeKeys": {},
