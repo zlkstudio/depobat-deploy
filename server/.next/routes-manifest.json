@@ -59,6 +59,14 @@
       "namedRegex": "^/admin/catalog/produse/(?<nxtPid>[^/]+?)(?:/)?$"
     },
     {
+      "page": "/api/admin/brands/[slug]",
+      "regex": "^/api/admin/brands/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/api/admin/brands/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
       "page": "/api/admin/categories/[slug]",
       "regex": "^/api/admin/categories/([^/]+?)(?:/)?$",
       "routeKeys": {
@@ -141,6 +149,12 @@
       "regex": "^/admin/catalog(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/admin/catalog(?:/)?$"
+    },
+    {
+      "page": "/admin/catalog/branduri",
+      "regex": "^/admin/catalog/branduri(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/catalog/branduri(?:/)?$"
     },
     {
       "page": "/admin/catalog/categorii/nou",

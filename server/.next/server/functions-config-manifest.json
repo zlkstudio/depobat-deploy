@@ -2,6 +2,8 @@
   "version": 1,
   "functions": {
     "/[categorie]/[produs]/fisa-tehnica": {},
+    "/api/admin/brands/[slug]": {},
+    "/api/admin/brands": {},
     "/api/admin/categories/[slug]": {},
     "/api/admin/categories": {},
     "/api/admin/export": {},
