@@ -10,7 +10,7 @@ Variabile de mediu:
   ADMIN_PASSWORD  = (parola de admin)
   NOTIFY_EMAIL    = sales@depobat.ro
   MAIL_FROM       = Depobat Website <noreply@depobat.ro>
-  WHATSAPP_NUMBER = 407xxxxxxxx
+  WHATSAPP_NUMBER = 40725508386   (opțional; implicit e cel din site.ts)
 
 Actualizare: înlocuiți folderul server/ cu cel din pachetul nou, apoi Restart din Setup Node.js App.
 Erori la pornire: fișierul stderr.log din acest folder.
