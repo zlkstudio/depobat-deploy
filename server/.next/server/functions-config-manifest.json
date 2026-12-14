@@ -2,17 +2,17 @@
   "version": 1,
   "functions": {
     "/[categorie]/[produs]/fisa-tehnica": {},
-    "/api/admin/brands": {},
     "/api/admin/brands/[slug]": {},
-    "/api/admin/categories/[slug]": {},
-    "/api/admin/categories": {},
+    "/api/admin/brands": {},
     "/api/admin/export": {},
     "/api/admin/products/bulk": {},
-    "/api/admin/submissions/[id]": {},
+    "/api/admin/categories/[slug]": {},
     "/api/admin/products/[id]": {},
-    "/media/[file]": {},
-    "/api/admin/products": {},
+    "/api/admin/submissions/[id]": {},
     "/api/admin/uploads": {},
-    "/api/submissions": {}
+    "/api/admin/products": {},
+    "/api/submissions": {},
+    "/media/[file]": {},
+    "/api/admin/categories": {}
   }
 }
