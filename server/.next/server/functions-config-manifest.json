@@ -4,15 +4,15 @@
     "/[categorie]/[produs]/fisa-tehnica": {},
     "/api/admin/brands/[slug]": {},
     "/api/admin/brands": {},
-    "/api/admin/export": {},
-    "/api/admin/products/bulk": {},
     "/api/admin/categories/[slug]": {},
+    "/api/admin/categories": {},
+    "/api/admin/export": {},
     "/api/admin/products/[id]": {},
+    "/api/admin/products/bulk": {},
+    "/api/admin/products": {},
     "/api/admin/submissions/[id]": {},
     "/api/admin/uploads": {},
-    "/api/admin/products": {},
     "/api/submissions": {},
-    "/media/[file]": {},
-    "/api/admin/categories": {}
+    "/media/[file]": {}
   }
 }
